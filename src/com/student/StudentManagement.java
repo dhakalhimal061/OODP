@@ -4,13 +4,12 @@ import java.util.ArrayList;
 public class StudentManagement {
 	static ArrayList<String> students = new ArrayList<>();
 	public static void main(String[] args) {
-		System.out.println("Student Management System");
+		System.out.println("Welcome to Student Management System");
 		System.out.println("-------------------------");
 		addStudent("Anurag");
 		addStudent("Himal");
 		addStudent("Ankit");
-		
-		
+				
 		displayInfo();
 	}
 	public static void addStudent(String name) {
@@ -25,6 +24,4 @@ public class StudentManagement {
 			System.out.println(student);			
 		}
 	}
-	
-
 }
