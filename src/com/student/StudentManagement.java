@@ -12,6 +12,7 @@ public class StudentManagement {
 			
 		searchStudent("Anurag");
 		displayInfo();
+		deleteStudent("Ankit");
 	}
 	public static void addStudent(String name) {
 		
@@ -33,6 +34,16 @@ public class StudentManagement {
 		}
 		else {
 			System.out.println(name+ " not found");
+		}
+	}
+	public static void deleteStudent(String name) {
+		
+		if(students.remove(name)) {
+			System.out.println(name+" delete successfully");
+			
+		}
+		else {
+			System.out.println(name+" is not in the record");	
 		}
 	}
 }
